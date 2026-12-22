@@ -1,0 +1,9 @@
+{
+  "name": "vinicius-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": "24.x"},
+  "scripts": {"build": "node --check api/projects.js"},
+  "dependencies": {"@neondatabase/serverless": "^1.0.0"}
+}
